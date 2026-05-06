@@ -1,3 +1,9 @@
+hubspot:
+  deal_properties:
+    delivery_date: "delivery_date"        # custom property — verify internal name in your HubSpot instance
+    sale_pending_date: "sale_pending_date" # custom property — verify internal name
+    close_date: "closedate"               # standard HubSpot property
+
 sheets:
   master_sip_tracker_id: "1sorYmbt8dGlUVr107ZCU-AJ4tOnTrWqymGYF7MUMypE"
   unassigned_completed_tab: "Unassigned-Completed"
