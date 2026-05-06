@@ -1,0 +1,15 @@
+sheets:
+  master_sip_tracker_id: "1sorYmbt8dGlUVr107ZCU-AJ4tOnTrWqymGYF7MUMypE"
+  unassigned_completed_tab: "Unassigned-Completed"
+  audit_sheet_id: ""  # TBD: share with audit team after provisioning
+
+concurrency:
+  hubspot_semaphore: 5
+  sheets_semaphore: 3
+
+schedule:
+  cron: "0 6 * * 1"
+
+cache:
+  directory: ".cache/diskcache"
+  ttl_seconds: 86400  # 24h

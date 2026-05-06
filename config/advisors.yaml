@@ -1,0 +1,54 @@
+# Pre-sale advisor allow-list: name, hubspot_user_id, active_from, active_to (null = still active)
+advisors:
+  - name: Henry
+    hubspot_user_id: "HUB_001"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Aaron
+    hubspot_user_id: "HUB_002"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Shivam
+    hubspot_user_id: "HUB_003"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Pratishtha
+    hubspot_user_id: "HUB_004"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Cleo
+    hubspot_user_id: "HUB_005"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Ravneet
+    hubspot_user_id: "HUB_006"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Karan
+    hubspot_user_id: "HUB_007"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Alisa
+    hubspot_user_id: "HUB_008"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Abdullahi
+    hubspot_user_id: "HUB_009"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Max
+    hubspot_user_id: "HUB_010"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Ahiraam
+    hubspot_user_id: "HUB_011"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Chris
+    hubspot_user_id: "HUB_012"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Van
+    hubspot_user_id: "HUB_013"
+    active_from: "2024-01-01"
+    active_to: null
