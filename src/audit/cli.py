@@ -31,7 +31,7 @@ def _load_deal_props() -> dict[str, str]:
 
 
 async def _run(contact_id: str, deal_ref: str | None) -> None:
-    load_dotenv()
+    load_dotenv(dotenv_path=_CONFIG.parent / ".env")
     token = os.environ.get("HUBSPOT_PRIVATE_APP_TOKEN", "")
     if not token:
         raise SystemExit("HUBSPOT_PRIVATE_APP_TOKEN not set in .env")

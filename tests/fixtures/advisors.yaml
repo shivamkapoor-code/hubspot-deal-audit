@@ -1,4 +1,4 @@
-# Fixture allow-list used by tests (not production data)
+# Synthetic advisor allow-list for unit tests only — not production data.
 advisors:
   - name: Alice
     hubspot_user_id: "ADV_001"

@@ -1,54 +1,72 @@
-# Pre-sale advisor allow-list: name, hubspot_user_id, active_from, active_to (null = still active)
+# Pre-sale advisor allow-list.
+# active_from: date the advisor joined pre-sales (YYYY-MM-DD) — UPDATE these to real dates.
+# active_to: null if still active, otherwise last active date.
 advisors:
-  - name: Henry
-    hubspot_user_id: "HUB_001"
+  - name: Faheem Afridi
+    hubspot_user_id: "79700020"
     active_from: "2024-01-01"
     active_to: null
-  - name: Aaron
-    hubspot_user_id: "HUB_002"
+  - name: Madhuri Yadav
+    hubspot_user_id: "90035779"
     active_from: "2024-01-01"
     active_to: null
-  - name: Shivam
-    hubspot_user_id: "HUB_003"
+  - name: Abdullah Sohail
+    hubspot_user_id: "85007365"
     active_from: "2024-01-01"
     active_to: null
-  - name: Pratishtha
-    hubspot_user_id: "HUB_004"
+  - name: Saabir Elmi
+    hubspot_user_id: "76029714"
     active_from: "2024-01-01"
     active_to: null
-  - name: Cleo
-    hubspot_user_id: "HUB_005"
+  - name: Sadaf Zia
+    hubspot_user_id: "1946540698"
     active_from: "2024-01-01"
     active_to: null
-  - name: Ravneet
-    hubspot_user_id: "HUB_006"
+  - name: Alex Aguilar Perez
+    hubspot_user_id: "84546871"
     active_from: "2024-01-01"
     active_to: null
-  - name: Karan
-    hubspot_user_id: "HUB_007"
+  - name: Palak Kothari
+    hubspot_user_id: "1553198105"
     active_from: "2024-01-01"
     active_to: null
-  - name: Alisa
-    hubspot_user_id: "HUB_008"
+  - name: Parm Chahal
+    hubspot_user_id: "81665644"
     active_from: "2024-01-01"
     active_to: null
-  - name: Abdullahi
-    hubspot_user_id: "HUB_009"
+  - name: Yatin Makker
+    hubspot_user_id: "82724554"
     active_from: "2024-01-01"
     active_to: null
-  - name: Max
-    hubspot_user_id: "HUB_010"
+  - name: Saddat Khan
+    hubspot_user_id: "87332935"
     active_from: "2024-01-01"
     active_to: null
-  - name: Ahiraam
-    hubspot_user_id: "HUB_011"
+  - name: Maheel Mirza
+    hubspot_user_id: "80043340"
     active_from: "2024-01-01"
     active_to: null
-  - name: Chris
-    hubspot_user_id: "HUB_012"
+  - name: Zoraiz Khan
+    hubspot_user_id: "81967853"
     active_from: "2024-01-01"
     active_to: null
-  - name: Van
-    hubspot_user_id: "HUB_013"
+  - name: Andrew Beshay
+    hubspot_user_id: "89058572"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Geerthanan Ambalavanan
+    hubspot_user_id: "81977996"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Nargis Shokir
+    hubspot_user_id: "814936391"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Osman Shaikh
+    hubspot_user_id: "90035802"
+    active_from: "2024-01-01"
+    active_to: null
+  - name: Anthony Wang
+    hubspot_user_id: "82724553"
     active_from: "2024-01-01"
     active_to: null
